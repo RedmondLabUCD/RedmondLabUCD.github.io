@@ -63,7 +63,7 @@ nav_pages:
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
   last_name: Redmond
-  first_name: ["S."]
+  first_name: ["S. J."]
   style: citesty
   locale: en
   source: /assets/
