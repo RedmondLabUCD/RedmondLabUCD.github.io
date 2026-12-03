@@ -1,22 +1,22 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Richard Feynman"
-title: "Professor of Physics"
-institution: "California Institute of Technology"
-email: richard@university.edu
-photo: headshot.jpg  # place your photo in images/
+name: "Stephen J. Redmond"
+title: "Professor of Biomedical Engineering"
+institution: "University College Dublin"
+email: stephen.redmond@ucd.ie
+photo: placeholder.svg  # place your photo in images/ and update this
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
-  github: "https://github.com/"
-  researchgate: "https://www.researchgate.net/"
-  orcid: ""
+  google_scholar: ""
+  github: ""
+  researchgate: ""
+  orcid: "https://orcid.org/0000-0002-2630-5449"
   twitter: ""
-  linkedin: ""
+  linkedin: "https://www.linkedin.com/in/stephen-redmond-4937665/"
   cv: ""  # e.g., "papers/cv.pdf"
 
 # ============================================================
@@ -25,7 +25,7 @@ links:
 accent_color: "#1a7a6d"      # theme color; light and dark variants are derived automatically
 dark_mode: true              # set to false to disable dark mode entirely
 math: false                  # true loads MathJax on every page; or add `math: true` to individual pages
-description: "Academic webpage of Dr. Richard Feynman"
+description: "Academic webpage of Stephen J. Redmond"
 
 # When deploying with the included GitHub Actions workflow these are filled
 # in automatically from your Pages settings (user site, project site, or
@@ -36,7 +36,7 @@ baseurl: ""
 # Analytics -- fill in whichever service you use; leave the rest blank.
 analytics:
   google_id: ""          # Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX
-  plausible_domain: ""   # Plausible: your site's domain, e.g. jsmith.github.io
+  plausible_domain: "RedmondLabUCD.github.io"   # Plausible: your site's domain, e.g. jsmith.github.io
   umami_website_id: ""   # Umami: website ID (and umami_src if self-hosted)
   umami_src: ""          #   default https://cloud.umami.is/script.js
   goatcounter: ""        # GoatCounter: your code, e.g. jsmith (for jsmith.goatcounter.com)
@@ -62,8 +62,8 @@ nav_pages:
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
-  last_name: Feynman
-  first_name: ["R. P.", "R."]
+  last_name: Redmond
+  first_name: ["S."]
   style: citesty
   locale: en
   source: /assets/
